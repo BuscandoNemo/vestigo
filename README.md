@@ -1,15 +1,38 @@
-# Vestigo
+# Vestigo Connect
+
+**Connecting the world.**
 
 ![Vestigo stag holding a cup](assets/vestigo-cup.png)
 
-**Move unseen.**
+Vestigo Connect, also known as **Vestigo**, is a browser workspace for separate profiles, shared account access and browser connection routing.
 
-A browser and workspace for separate profiles and connected browsing. Vestigo is currently available only for **alpha testing**.
+Keep a login and its browser setup together, then share the saved setup with approved teammates across devices. Your team has work to do. Hunting down a login shouldn’t be part of it.
 
-[Visit the Vestigo page](https://buscandonemo.github.io/vestigo/)
+## What Vestigo does
 
-Updates are delivered inside Vestigo to authenticated testers when a release is ready. This repository contains the public page and brand assets only. Application source and installer releases are private.
+- Keeps browser profiles separate for the accounts you work with.
+- Saves browser setups so you can return to the context you need.
+- Lets approved teammates use a shared setup across devices.
+- Brings browser connection controls into the same workspace.
 
-Report issues through Help in Vestigo. No public installer downloads are provided here.
+Only share accounts you’re authorised to use, within each service’s rules. Browser routing concerns the browser environment; it does not imply device-wide VPN coverage.
+
+## Find Vestigo
+
+- [Website](https://vestigoconnect.com/)
+- [GitHub](https://github.com/BuscandoNemo/vestigo)
+- [GitHub Pages](https://buscandonemo.github.io/vestigo/)
+- [LinkedIn](https://www.linkedin.com/company/145400031/)
+- [Crunchbase](https://www.crunchbase.com/organization/vestigo-connect)
+- [Instagram](https://www.instagram.com/vestigoconnect/)
+- [Facebook](https://www.facebook.com/profile.php?id=61596270775431)
+
+The profiles above refer to the same product: **Vestigo / Vestigo Connect** at **vestigoconnect.com**.
+
+## Product access and support
+
+Vestigo is currently available through private alpha testing. Product information and updates are on the [official website](https://vestigoconnect.com/). Existing testers receive updates inside Vestigo when a release is ready.
+
+Report issues through Help in Vestigo. This repository contains the public page and brand assets only. Application source and installer releases are private; no public installer downloads are provided here.
 
 © 2026 Vestigo. All rights reserved. Brand assets may not be reused without permission.
