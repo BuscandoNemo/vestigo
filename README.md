@@ -29,6 +29,21 @@ Only share accounts you’re authorised to use, within each service’s rules. B
 
 The profiles above refer to the same product: **Vestigo / Vestigo Connect** at **vestigoconnect.com**.
 
+
+## Website languages
+
+Read about Vestigo / Vestigo Connect in your language:
+
+- [English](https://vestigoconnect.com/)
+- [Español](https://vestigoconnect.com/es)
+- [Deutsch](https://vestigoconnect.com/de)
+- [日本語](https://vestigoconnect.com/ja)
+- [Français](https://vestigoconnect.com/fr)
+- [Português](https://vestigoconnect.com/pt)
+- [Русский](https://vestigoconnect.com/ru)
+
+Each version includes the product overview, shared-account guide, browser routing and VPN comparison, and privacy information.
+
 ## Product access and support
 
 Vestigo is currently available through private alpha testing. Product information and updates are on the [official website](https://vestigoconnect.com/). Existing testers receive updates inside Vestigo when a release is ready.
