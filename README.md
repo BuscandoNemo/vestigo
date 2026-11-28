@@ -21,7 +21,8 @@ Only share accounts you’re authorised to use, within each service’s rules. B
 
 - [Website](https://vestigoconnect.com/)
 - [GitHub](https://github.com/BuscandoNemo/vestigo)
-- [GitHub Pages](https://buscandonemo.github.io/vestigo/)
+- [Vestigo — brand overview](https://buscandonemo.github.io/vestigo/)
+- [Vestigo Connect — product overview](https://buscandonemo.github.io/vestigo/vestigo-connect.html)
 - [LinkedIn](https://www.linkedin.com/company/145400031/)
 - [Crunchbase](https://www.crunchbase.com/organization/vestigo-connect)
 - [Instagram](https://www.instagram.com/vestigoconnect/)
