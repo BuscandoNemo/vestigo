@@ -1,4 +1,4 @@
-# Vestigo Connect
+# Vestigo
 
 **Connecting the world.**
 
